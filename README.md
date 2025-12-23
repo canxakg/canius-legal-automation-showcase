@@ -108,7 +108,7 @@ This project was built with a focus on performance, data integrity, and develope
 
 If you are interested in the technical details of this project or would like to discuss a potential collaboration, please feel free to reach out.
 
-**Canius Akgun**
+**Can Akgun**
 
 * [[LinkedIn Profile Link](https://www.linkedin.com/in/can-akg%C3%BCn-7574b624a/)]
 * [mhmtcn53xx@gmail.com]
