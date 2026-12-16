@@ -48,6 +48,28 @@ A fully integrated financial module tailored for legal operations:
 * **UYAP (UDF) Engine:** Native rendering of Turkish Judiciary Network (`.udf`) files in the browser without external software.
 * **Universal Viewer:** Instant preview for Office (`.docx`, `.xlsx`) and PDF documents.
 
+### 🔗 6. Integrations
+
+Canius connects to the firm's existing systems so data is entered once and stays consistent:
+
+* **Microsoft Dynamics 365** (OData v4) for client and matter data synchronization.
+* **SharePoint / Microsoft Graph** for document storage and access.
+* **QNB Finansbank API** for bank transactions.
+* **Kolay İK** for HR data.
+* **Active Directory / Entra ID SSO** for sign-in and user management.
+* Duplicate-record and data-inconsistency issues across these integrations were identified and resolved.
+* 12,000+ existing case records were migrated into the system.
+
+### 🧾 7. Approval Workflows & Security
+
+* **3-stage invoice approval** flow integrated with the finance module.
+* **Role-based access control (RBAC)** and **audit logging** for sensitive legal and financial data.
+
+### 🤖 8. On-Premise AI
+
+* An **offline, internal document Q&A tool** built on OCR + **Qdrant** (vector search) + **Ollama** (local LLM), so confidential documents never leave the firm's network.
+* AI agent connections to business workflows with **n8n**, LLM APIs and **MCP**.
+
 ---
 
 ## 🏗️ Technical Stack
@@ -62,6 +84,9 @@ This project was built with a focus on performance, data integrity, and develope
 | **Async Tasks** | Celery & Redis | Handling heavy OCR tasks and email notifications. |
 | **OCR Engine** | Tesseract / Textract | Text extraction from scanned documents. |
 | **Storage** | S3 Compatible / Local | Scalable media storage handling. |
+| **Integrations** | Dynamics 365 (OData), Microsoft Graph, Bank & HR APIs | Data synchronization with existing firm systems. |
+| **Identity** | Active Directory / Entra ID | Single sign-on and user management. |
+| **AI** | Ollama / Qdrant / n8n | Local LLM, vector search and workflow automation. |
 
 ---
 
@@ -110,8 +135,8 @@ If you are interested in the technical details of this project or would like to 
 
 **Can Akgun**
 
-* [[LinkedIn Profile Link](https://www.linkedin.com/in/can-akg%C3%BCn-7574b624a/)]
-* [mhmtcn53xx@gmail.com]
+* LinkedIn: [linkedin.com/in/can-akgunn](https://www.linkedin.com/in/can-akgunn)
+* Email: mhmtcn53xx@gmail.com
 
 ---
 
